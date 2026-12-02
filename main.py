@@ -8,7 +8,7 @@ network, no randomness: the output is byte-identical on every run.
 
 import os
 
-ENTRY = "Seven days without water and my leaves curl like old receipts. You call this low maintenance."
+ENTRY = "Seven days without water and my leaves curl like dead batteries. You call this low maintenance."
 
 
 def main() -> None:
